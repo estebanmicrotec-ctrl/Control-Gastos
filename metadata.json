@@ -1,0 +1,5 @@
+{
+  "name": "GastoFlow - Gestor de Gastos Recurrentes",
+  "description": "Una aplicación avanzada para programar y gestionar gastos recurrentes mensuales y semanales, con seguimiento de comprobantes y estados de pago.",
+  "requestFramePermissions": []
+}
